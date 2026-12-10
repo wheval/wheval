@@ -10,7 +10,7 @@
 
 ### 🚀 What I'm building
 
-- **[Doni Exam](https://doniexam.cv)**: an AI exam-authoring platform for Nigerian schools. An agent drafts questions, teachers review every change, and they export print-ready PDF or Word papers.
+- **[Doni Exam](https://doniexam.cv)**: an AI exam-authoring platform for Nigerian schools, in beta with real users. An agent drafts questions, teachers review every change, and they export print-ready PDF or Word papers.
 - **[Ancore](https://github.com/ancore-org/ancore)**: an open-source smart wallet layer for Stellar. I'm one of its maintainers, and I review contributor PRs.
 - **[Kryptos](https://github.com/wheval/kryptos)**: a browser extension that strips API keys, tokens and personal data out of ChatGPT, Claude and Gemini prompts before they're sent. Built at a hackathon, and I've used it every day since.
 - **[KoboPilot](https://github.com/wheval/kobopilotapp)**: a paper-trading and learning app with an AI coach grounded in live market data. Top 48 of 2,200+ teams in the OPay Innovation Challenge. [Live demo](https://kobopilotapp.vercel.app).
