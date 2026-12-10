@@ -24,7 +24,7 @@
 
 ### 📫 Reach out
 
-<a href="https://wheval.xyz" target="_blank"><img src="https://skillicons.dev/icons?i=safari" alt="website" height="30" width="30" /></a>
+<a href="https://wheval.xyz" target="_blank"><img src="./assets/website.svg" alt="website" height="30" width="30" /></a>
 <a href="https://www.linkedin.com/in/wheval/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" alt="linkedin" height="30" width="30" /></a>
 <a href="https://x.com/whevaldev" target="_blank"><img src="https://skillicons.dev/icons?i=twitter" alt="x" height="30" width="30" /></a>
 <a href="mailto:whevalmezeegbe@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="email" height="30" width="30" /></a>
