@@ -1,9 +1,9 @@
 <h1 align="center">Hi, I'm Wheval 👋</h1>
 
-<h3 align="center">Full-Stack Software Engineer · building AI-agent products</h3>
+<h3 align="center">Software Engineer · building AI-agent products</h3>
 
 <p align="center">
-  I ship web products end to end: Next.js and React on the front, NestJS and PostgreSQL on the back, with queues, payments, tests and CI/CD around them. Currently a full-stack engineer at FLOF.ng.
+  I ship web products end to end.
 </p>
 
 ---
