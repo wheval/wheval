@@ -1,54 +1,29 @@
-<h1 align="center">Hello, I'm Wheval! <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="30px" /></h1>
+<h1 align="center">Hi, I'm Wheval 👋</h1>
 
-<h3 align="center">Fullstack Developer</h4>
-
-<!--   
-### 🐱‍👤 Who am I?
-
-<!-- <ul style="list-style: none;">
-  <li>🌍 I’m a frontend developer with a passion for building engaging digital experiences across Web2 and Web3 ecosystems.</li>
-  <li>💡 My obsessions: <b>Frontend Development</b>, <b>Open Source</b>, <b>Blockchain Tech</b>, and <b>Family</b>.</li>
-</ul> -->
-<!--   
-### 🤸‍♂️ Currently Learning
-
-<!--   
-I’m diving deep into Blockchain Development, specifically focusing on Starknet and the Cairo programming language. This emerging space has captured my interest due to its potential to reshape the web and how developers build decentralized applications.
--->
+<h3 align="center">Full-Stack Software Engineer · building AI-agent products</h3>
 
 <p align="center">
-  <h2>🛠 My Toolbox</h2>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nextjs,figma,rust,git,github,html,css,javascript,typescript,react,mongodb,postgres,md,vscode,githubactions" />
-  </a>
+  I ship web products end to end: Next.js and React on the front, NestJS and PostgreSQL on the back, with queues, payments, tests and CI/CD around them. Currently a full-stack engineer at FLOF.ng.
 </p>
-
-
-<!-- <h2>🔮 Random Facts</h2>
-<ul style="list-style: none;">
-  <li>🎓 I'm an Engineering undergraduate with a focus on expanding my knowledge in both Web2 and Web3 technologies.</li>
-  <li>🎶 Occasionally, I enjoy creating music in my free time.</li>
-</ul> -->
 
 ---
 
-<div align="center">
-<!--   <a href="#" title="Wheval">
-    <img width="500" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wheval&hide=c%23,powershell,Mathematica,Ruby,Objective-C,Objective-C%2b%2b,Cuda&title_color=ffffff&text_color=ffffff&icon_color=61dafb&bg_color=000000&langs_count=8&layout=compact&border_color=61dafb&hide_border=true" />
-    <br/>
-  </a> -->
-<!--   <a href="#" title="Wheval">
-    <img width="500" src="https://github-readme-stats.vercel.app/api?username=wheval&show_icons=true&theme=react&title_color=ffffff&bg_color=000000&border_color=ffffff&hide_border=true" />
-  </a> -->
-<!--   <p><img width="500" align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=wheval&theme=highcontrast&title_color=ffffff&text_color=ffffff&icon_color=61dafb&bg_color=000000&border_color=61dafb&hide_border=true" alt="wheval" /></p> -->
-</div>
+### 🚀 What I'm building
 
-<!--->
+- **[Doni Exam](https://doniexam.cv)**: an AI exam-authoring platform for Nigerian schools. An agent drafts questions, teachers review every change, and they export print-ready PDF or Word papers.
+- **[Ancore](https://github.com/ancore-org/ancore)**: an open-source smart wallet layer for Stellar. I'm one of its maintainers, and I review contributor PRs.
+- **[Kryptos](https://github.com/wheval/kryptos)**: a browser extension that strips API keys, tokens and personal data out of ChatGPT, Claude and Gemini prompts before they're sent. Built at a hackathon, and I've used it every day since.
+- **[KoboPilot](https://github.com/wheval/kobopilotapp)**: a paper-trading and learning app with an AI coach grounded in live market data. Top 48 of 2,200+ teams in the OPay Innovation Challenge. [Live demo](https://kobopilotapp.vercel.app).
+
+### 🛠 Toolbox
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nextjs,react,typescript,nodejs,postgres,redis,git,github,githubactions,docker,figma,vscode" />
+</p>
 
 ### 📫 Reach out
-<a href="https://twitter.com/whevaldev" target="blank"><img align="center" src="https://skillicons.dev/icons?i=twitter" alt="twitter" height="30" width="30" /></a>
-<a href="https://www.linkedin.com/in/wheval/" target="blank"><img align="center" src="https://skillicons.dev/icons?i=linkedin" alt="linkedin" height="30" width="30" /></a>
-<a href="mailto:whevalmezeegbe@gmail.com" target="blank"><img align="center" src="https://skillicons.dev/icons?i=gmail"  height="30" width="30" ></a>
-<div align="">
-  <a href="https://dev.to/whevaltech" target="_blank"><img src="https://img.shields.io/badge/DEV-%230A0A0A.svg?&style=flat-square&logo=DEV.to&logoColor=white" alt="DEV.to"></a>
-</div>
+
+<a href="https://wheval.xyz" target="_blank"><img src="https://skillicons.dev/icons?i=safari" alt="website" height="30" width="30" /></a>
+<a href="https://www.linkedin.com/in/wheval/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" alt="linkedin" height="30" width="30" /></a>
+<a href="https://x.com/whevaldev" target="_blank"><img src="https://skillicons.dev/icons?i=twitter" alt="x" height="30" width="30" /></a>
+<a href="mailto:whevalmezeegbe@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="email" height="30" width="30" /></a>
