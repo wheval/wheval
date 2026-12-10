@@ -19,6 +19,7 @@
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nextjs,react,typescript,nodejs,postgres,redis,git,github,githubactions,docker,figma,vscode" />
+  <img src="./assets/claude-code.svg" width="48" height="48" alt="Claude Code" title="Claude Code" />
 </p>
 
 ### 📫 Reach out
